@@ -1,7 +1,9 @@
 package com.calculadora;
 
 //Taller de conflictos
+//Comentario de la clase
 public class Calculadora {
+    //comentario metodo main
     public static void main(String[] args) {
         int a = 8;
         int b = 3;
